@@ -17,15 +17,15 @@ aws-student-builder-group/
 
 ## 2026–2027 Impact Tracker
 
-| Metric | Target | Actual |
-|--------|--------|--------|
-| Members | 1000 | 22 |
-| Events | 8 | 0 |
-| Workshops | 12 | 0 |
-| Projects | 4 | 0 |
-| Certifications | 30 | 0 |
-| Speakers | 100 | 1 |
-| Students reached | 40 | 0 |
+| Metric | Numbers |
+|--------|--------|
+| Members | 22 |
+| Events | 1 |
+| Workshops | 0 |
+| Projects | 0 |
+| Certifications | 0 |
+| Speakers | 1 |
+| Students reached | 40 |
 
 Update `impact/metrics.md` after every event.
 
