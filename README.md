@@ -1,43 +1,54 @@
-# AWS SBGL at Hetauda City College — Student Builder Group 🇳🇵
+# AWS Student Builder Group at Hetauda City College 🇳🇵
 
-Leader portfolio + community hub for 2026–2027.
-SBGL 2026 at HCC — documenting events, workshops, projects, and impact with evidence.
+We are a student-led group in Hetauda, Nepal, that learns AWS by building on it. Any year and any faculty
+can join, and no experience is needed. This repository holds our events, member projects, impact numbers
+and the source of our website.
 
-**Website:** https://neemlama.github.io/AWS-SBGL-at-HCC-Student-Builder-Group/
+**[Visit the website](https://neemlama.github.io/AWS-SBGL-at-HCC-Student-Builder-Group/)** ·
+**[Join on Meetup](https://www.meetup.com/aws-sbg-at-hetauda-city-college/)** ·
+**[Add your project](CONTRIBUTING.md)**
 
-## Structure
+[![Home page of the group website](website/public/share.jpg)](https://neemlama.github.io/AWS-SBGL-at-HCC-Student-Builder-Group/)
 
-```
-aws-student-builder-group/
-├── README.md
-├── events/               # one folder per event (date + topic)
-├── workshops/            # hands-on labs, slides, code
-├── projects/             # member builds
-├── resources/            # links from Box kit + AWS resources
-├── website/              # source of the group website
-└── impact/               # metrics, reports, Best-in-Class
-```
+## Impact, 2026–2027
 
-## 2026–2027 Impact Tracker
+| Members | Events | Speakers | Students reached |
+|:---:|:---:|:---:|:---:|
+| 92 | 1 | 3 | 40 |
 
-| Metric | Numbers |
-|--------|--------|
-| Members | 22 |
-| Events | 1 |
-| Workshops | 0 |
-| Projects | 0 |
-| Certifications | 0 |
-| Speakers | 1 |
-| Students reached | 40 |
+Last updated 28 December 2026. Sources and the full list: [impact/metrics.md](impact/metrics.md).
 
-Update `impact/metrics.md` after every event.
+## Events
 
-## How to add an event
+| Date | Event | Place |
+|---|---|---|
+| 8 October 2026 | [Intro to Cloud Technologies with AWS](events/2026-10-08-intro-to-cloud/README.md) | Sahid Aakash Memorial Campus, Hetauda |
 
-1. Copy `events/_template/` to `events/YYYY-MM-topic/`
-2. Fill `README.md`, add photos/slides (no private data)
-3. Update `impact/metrics.md`
-4. Commit + push
+New dates go up on [Meetup](https://www.meetup.com/aws-sbg-at-hetauda-city-college/) first.
+The sessions we plan to run are in [workshops](workshops/README.md).
 
-> Source: AWS SBGL 2026 Box kit (Welcome, Event Toolkit, Publishing Brief, Reporting).
-> Do not commit NDA / private attendee PII.
+## Core team
+
+| Name | Role |
+|---|---|
+| Neem Jangbu Lama | Group Leader |
+| Nirajan Khatiwada | Technical Lead |
+| Dikshant Rana Magar | Technical Lead |
+| Ranjan Khanal | Community Lead |
+| Pranish Shrestha | Events Lead |
+| Shriya Karki | Content Lead |
+
+## What is in here
+
+| Folder | Contents |
+|---|---|
+| [events](events/README.md) | One page per event, and how to add one |
+| [workshops](workshops/README.md) | Planned sessions, later their labs and code |
+| [projects](projects/README.md) | What members have built |
+| [resources](resources/README.md) | Free places to learn AWS |
+| [impact](impact/metrics.md) | Our numbers and where they come from |
+| [website](website/README.md) | Source of the website |
+
+---
+
+This is a student-led group. It is not run by AWS, and the views here are our own.

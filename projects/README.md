@@ -1,12 +1,9 @@
 # Projects
 
-Member builds. One folder per project.
+What members have built. There are no projects yet, so yours can be the first.
 
-## How to add
-See `/CONTRIBUTING.md` — copy `projects/_TEMPLATE/` to `projects/<your-project>/`.
+To add one, copy `_TEMPLATE` to a folder of your own and open a pull request. The steps are in
+[CONTRIBUTING.md](../CONTRIBUTING.md). Then add a row here:
 
-## List
-
-| Project | By | AWS used | Link |
-|---------|----|----------|------|
-| _example_ | _you?_ | EC2/S3/... | `projects/_TEMPLATE/` |
+| Project | By | AWS used |
+|---|---|---|

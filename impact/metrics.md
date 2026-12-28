@@ -1,24 +1,21 @@
-# Impact — 2026-2027
+# Impact, 2026–2027
 
-Evidence, not just title. Update after every event.
+Last updated 28 December 2026. Update after every event, then copy the main numbers to the
+[main README](../README.md).
 
-## Metrics
+| Metric | Count | Source |
+|---|---:|---|
+| Members | 92 | [Meetup group](https://www.meetup.com/aws-sbg-at-hetauda-city-college/), 28 December 2026 |
+| Events | 1 | [events](../events/README.md) |
+| Speakers | 3 | Photos and videos of the 8 October event |
+| Students reached | 40 | Organisers' count, 8 October event |
+| Workshops | 0 | [workshops](../workshops/README.md) |
+| Member projects | 0 | [projects](../projects/README.md) |
+| Certifications | 0 | Reported by members |
 
-| Metric | Count |
-|--------|-------|
-| Members | 0 |
-| Events | 0 |
-| Workshops | 0 |
-| Projects | 0 |
-| Certifications | 0 |
-| Speakers | 0 |
-| Students reached | 0 |
+## Growth
 
-## Reports
-
-- Add monthly report links here (from 06-Reporting Box folder).
-- Example: `2026-09-report.md` — attendance, feedback, photos.
-
-## Best in Class
-
-Nominate your best event write-up for the Box `07-Best In Class` showcase.
+| Date | Members | Events | Students reached |
+|---|---:|---:|---:|
+| 30 October 2026 | 22 | 1 | 40 |
+| 28 December 2026 | 92 | 1 | 40 |
