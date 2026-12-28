@@ -3,6 +3,8 @@
 Leader portfolio + community hub for 2026–2027.
 SBGL 2026 at HCC — documenting events, workshops, projects, and impact with evidence.
 
+**Website:** https://neemlama.github.io/AWS-SBGL-at-HCC-Student-Builder-Group/
+
 ## Structure
 
 ```
@@ -12,6 +14,7 @@ aws-student-builder-group/
 ├── workshops/            # hands-on labs, slides, code
 ├── projects/             # member builds
 ├── resources/            # links from Box kit + AWS resources
+├── website/              # source of the group website
 └── impact/               # metrics, reports, Best-in-Class
 ```
 
