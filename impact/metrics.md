@@ -8,7 +8,7 @@ Last updated 2 January 2027. Update after every event, then copy the main number
 | Members | 96 | [Meetup group](https://www.meetup.com/aws-sbg-at-hetauda-city-college/), 2 January 2027 |
 | Events | 1 | [events](../events/README.md) |
 | Speakers | 3 | Photos and videos of the 8 October event |
-| Students reached | 40 | Organisers' count, 8 October event |
+| Students reached | 15 | Organisers' count, 8 October event |
 | Workshops | 0 | [workshops](../workshops/README.md) |
 | Member projects | 0 | [projects](../projects/README.md) |
 | Certifications | 0 | Reported by members |
@@ -17,6 +17,6 @@ Last updated 2 January 2027. Update after every event, then copy the main number
 
 | Date | Members | Events | Students reached |
 |---|---:|---:|---:|
-| 30 October 2026 | 22 | 1 | 40 |
-| 28 December 2026 | 92 | 1 | 40 |
-| 2 January 2027 | 96 | 1 | 40 |
+| 30 October 2026 | 22 | 1 | 15 |
+| 28 December 2026 | 92 | 1 | 15 |
+| 2 January 2027 | 96 | 1 | 15 |

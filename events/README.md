@@ -2,7 +2,7 @@
 
 | Date | Event | Place | Students reached |
 |---|---|---|---|
-| 8 October 2026 | [Intro to Cloud Technologies with AWS](2026-10-08-intro-to-cloud/README.md) | Sahid Aakash Memorial Campus, Hetauda | 40 |
+| 8 October 2026 | [Intro to Cloud Technologies with AWS](2026-10-08-intro-to-cloud/README.md) | Sahid Aakash Memorial Campus, Hetauda | 15 |
 
 ## How to add an event
 

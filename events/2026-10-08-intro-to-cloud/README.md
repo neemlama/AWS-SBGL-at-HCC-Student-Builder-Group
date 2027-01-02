@@ -7,7 +7,7 @@ Our first event. It started from zero and needed no laptop and no AWS account.
 | Date | 8 October 2026 |
 | Place | Sahid Aakash Memorial Campus, Hetauda |
 | Speakers | 3 |
-| Students reached | 40 |
+| Students reached | 15 |
 | Meetup page | [Event on Meetup](https://www.meetup.com/aws-sbg-at-hetauda-city-college/events/316870867/) |
 
 ## What we covered
