@@ -1,7 +1,7 @@
 # AWS Student Builder Group at Hetauda City College 🇳🇵
 
-We are a student-led group in Hetauda, Nepal, that learns AWS by building on it. Any year and any faculty
-can join, and no experience is needed. This repository holds our events, member projects
+We are a student-led group in Hetauda, Nepal, that learns AWS by building on it. Students from any college,
+year or faculty can join, and no experience is needed. This repository holds our events, member projects
 and impact numbers.
 
 **[Visit the website](https://sbg-hetauda-city-college.github.io/)** ·
