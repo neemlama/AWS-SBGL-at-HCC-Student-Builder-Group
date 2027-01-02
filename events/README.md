@@ -7,7 +7,7 @@
 ## How to add an event
 
 1. Copy `_TEMPLATE` to `YYYY-MM-DD-topic` and fill in its `README.md`.
-2. Add the photos and videos to the website, as described in [website/README.md](../website/README.md).
+2. Add the photos and videos to the website, as described in [its README](https://github.com/sbg-hetauda-city-college/sbg-hetauda-city-college.github.io#add-an-event).
    Use the same folder name there.
 3. Add a row to the table above and to the one in the [main README](../README.md).
 4. Update [impact/metrics.md](../impact/metrics.md).

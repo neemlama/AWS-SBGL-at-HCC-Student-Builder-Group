@@ -1,6 +1,0 @@
-node_modules
-dist
-.DS_Store
-
-# The repository ignores videos; the site needs its small web copies.
-!public/events/**/*.mp4

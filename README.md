@@ -1,14 +1,14 @@
 # AWS Student Builder Group at Hetauda City College 🇳🇵
 
 We are a student-led group in Hetauda, Nepal, that learns AWS by building on it. Any year and any faculty
-can join, and no experience is needed. This repository holds our events, member projects, impact numbers
-and the source of our website.
+can join, and no experience is needed. This repository holds our events, member projects
+and impact numbers.
 
-**[Visit the website](https://neemlama.github.io/AWS-SBGL-at-HCC-Student-Builder-Group/)** ·
+**[Visit the website](https://sbg-hetauda-city-college.github.io/)** ·
 **[Join on Meetup](https://www.meetup.com/aws-sbg-at-hetauda-city-college/)** ·
 **[Add your project](CONTRIBUTING.md)**
 
-[![Home page of the group website](website/public/share.jpg)](https://neemlama.github.io/AWS-SBGL-at-HCC-Student-Builder-Group/)
+[![Home page of the group website](redirect/share.jpg)](https://sbg-hetauda-city-college.github.io/)
 
 ## Impact, 2026–2027
 
@@ -47,7 +47,7 @@ The sessions we plan to run are in [workshops](workshops/README.md).
 | [projects](projects/README.md) | What members have built |
 | [resources](resources/README.md) | Free places to learn AWS |
 | [impact](impact/metrics.md) | Our numbers and where they come from |
-| [website](website/README.md) | Source of the website |
+| [Website source](https://github.com/sbg-hetauda-city-college/sbg-hetauda-city-college.github.io) | In its own repository |
 
 ---
 

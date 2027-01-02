@@ -20,6 +20,6 @@ Our first event. It started from zero and needed no laptop and no AWS account.
 
 ## Photos and videos
 
-![Students and organisers in the classroom after the event](../../website/public/events/2026-10-08-intro-to-cloud/img-7549.webp)
+![Students and organisers in the classroom after the event](group.webp)
 
-All 4 photos and 3 videos are [on the website](https://neemlama.github.io/AWS-SBGL-at-HCC-Student-Builder-Group/#events).
+All 4 photos and 3 videos are [on the website](https://sbg-hetauda-city-college.github.io/#events).
