@@ -14,9 +14,9 @@ and impact numbers.
 
 | Members | Events | Speakers | Students reached |
 |:---:|:---:|:---:|:---:|
-| 92 | 1 | 3 | 40 |
+| 96 | 1 | 3 | 40 |
 
-Last updated 28 December 2026. Sources and the full list: [impact/metrics.md](impact/metrics.md).
+Last updated 2 January 2027. Sources and the full list: [impact/metrics.md](impact/metrics.md).
 
 ## Events
 
